@@ -1,0 +1,395 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6f9;
+    color: #1e293b;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #111827;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: white;
+}
+
+.logo span {
+    color: #3b82f6;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar ul a:hover {
+    color: #3b82f6;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 550px;
+    background:
+        linear-gradient(#0008, #0008),
+        url("assets/images/hero.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: #60a5fa;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+/* SECTIONS */
+
+.cars-section,
+.favorites-section,
+.sell-section,
+.history-section,
+.about-section,
+.contact-section {
+    padding: 70px 8%;
+}
+
+.cars-section h2,
+.favorites-section h2,
+.sell-section h2,
+.history-section h2,
+.about-section h2,
+.contact-section h2 {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+/* SEARCH */
+
+.search-area {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.search-area input,
+.search-area select {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    font-size: 15px;
+}
+
+/* CARDS */
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px #00000020;
+}
+
+.car-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    background: #e2e8f0;
+}
+
+.car-info {
+    padding: 20px;
+}
+
+.car-info h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.car-info p {
+    color: #64748b;
+    margin-bottom: 9px;
+}
+
+.car-price {
+    color: #2563eb;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.card-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.card-buttons button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background: #2563eb;
+}
+
+.card-buttons .favorite-btn {
+    background: #e11d48;
+}
+
+/* FAVORITES */
+
+.favorites-section {
+    background: white;
+}
+
+/* SELL FORM */
+
+.sell-section {
+    background: #eaf1ff;
+}
+
+.sell-section > p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #64748b;
+}
+
+#sellForm {
+    max-width: 600px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+#sellForm input {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+    font-size: 15px;
+}
+
+#sellForm button {
+    width: 100%;
+}
+
+/* ABOUT */
+
+.about-section {
+    text-align: center;
+    background: white;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: 20px auto 0;
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section p {
+    margin-top: 15px;
+    color: #64748b;
+}
+
+/* MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background: #0009;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 550px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.modal-content img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.modal-content h2 {
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    margin: 10px 0;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: #e11d48;
+    color: white;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: #3b82f6;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .cars-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .cars-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-area {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .cars-section,
+    .favorites-section,
+    .sell-section,
+    .history-section,
+    .about-section,
+    .contact-section {
+        padding: 45px 5%;
+    }
+}

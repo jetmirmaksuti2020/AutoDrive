@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDrive - Car Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Auto<span>Drive</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cars">Cars</a></li>
+                <li><a href="#sell">Sell Your Car</a></li>
+                <li><a href="#favorites">Favorites</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">FIND YOUR DREAM CAR</p>
+            <h1>Find Your Perfect Car</h1>
+            <p>Discover the best cars at the best prices.</p>
+            <a href="#cars" class="btn">Explore Cars</a>
+        </div>
+    </section>
+
+    <!-- CARS -->
+    <section class="cars-section" id="cars">
+        <h2>Available Cars</h2>
+        <p class="section-description">
+            Find your perfect vehicle from our collection.
+        </p>
+
+        <div class="search-area">
+            <input type="text" id="searchInput"
+                placeholder="Search for a car...">
+
+            <select id="brandFilter">
+                <option value="all">All Brands</option>
+                <option value="BMW">BMW</option>
+                <option value="Mercedes">Mercedes</option>
+                <option value="Volkswagen">Volkswagen</option>
+                <option value="Audi">Audi</option>
+                <option value="Toyota">Toyota</option>
+                <option value="Porsche">Porsche</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="default">Sort by</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="new">Newest First</option>
+            </select>
+        </div>
+
+        <div class="cars-grid" id="carsContainer"></div>
+    </section>
+
+    <!-- FAVORITES -->
+    <section class="favorites-section" id="favorites">
+        <h2>My Favorites ❤️</h2>
+        <div class="cars-grid" id="favoritesContainer"></div>
+    </section>
+
+    <!-- SELL CAR -->
+    <section class="sell-section" id="sell">
+        <h2>Sell Your Car</h2>
+        <p>Add your vehicle to our marketplace.</p>
+
+        <form id="sellForm">
+            <input type="text" id="carName"
+                placeholder="Car name" required>
+
+            <input type="text" id="carBrand"
+                placeholder="Brand" required>
+
+            <input type="number" id="carYear"
+                placeholder="Year" min="1900" max="2100" required>
+
+            <input type="number" id="carPrice"
+                placeholder="Price (€)" min="1" required>
+
+            <input type="text" id="carFuel"
+                placeholder="Fuel type" required>
+
+            <input type="text" id="carMileage"
+                placeholder="Mileage (km)" required>
+
+            <input type="file" id="carImage"
+                accept="image/*" required>
+
+            <button type="submit" class="btn">
+                Add Your Car
+            </button>
+        </form>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="history-section" id="history">
+        <h2>Recently Viewed</h2>
+        <div class="cars-grid" id="historyContainer"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <h2>About AutoDrive</h2>
+        <p>
+            AutoDrive is an online car marketplace where users
+            can discover, compare and sell vehicles.
+            Our goal is to make buying and selling cars simple
+            and convenient.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@autodrive.com</p>
+        <p>Phone: +383 44 000 000</p>
+    </section>
+
+    <!-- DETAILS MODAL -->
+    <div class="modal" id="carModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>AutoDrive</h2>
+        <p>© 2026 AutoDrive. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,3 +1,6 @@
+/* ======================================
+   AUTODRIVE - MAIN CSS
+====================================== */
 
 * {
     margin: 0;
@@ -16,18 +19,21 @@ body {
 
 header {
     background: #111827;
-    padding: 20px 8%;
+    padding: 20px 5%;
 }
 
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 25px;
 }
 
 .logo {
     font-size: 28px;
     color: white;
+    white-space: nowrap;
+    margin: 0;
 }
 
 .logo span {
@@ -36,14 +42,18 @@ header {
 
 .navbar ul {
     display: flex;
+    flex-wrap: wrap;
     list-style: none;
-    gap: 25px;
+    gap: 15px 20px;
+    margin: 0;
+    padding: 0;
+    justify-content: flex-end;
 }
 
 .navbar ul a {
     text-decoration: none;
     color: white;
-    font-size: 15px;
+    font-size: 14px;
     transition: 0.3s;
 }
 
@@ -101,6 +111,7 @@ header {
 
 .btn:hover {
     background: #1d4ed8;
+    color: white;
 }
 
 /* SECTIONS */
@@ -142,6 +153,7 @@ header {
 .search-area input,
 .search-area select {
     flex: 1;
+    min-width: 0;
     padding: 14px;
     border: 1px solid #ddd;
     border-radius: 6px;
@@ -281,6 +293,87 @@ header {
     color: #64748b;
 }
 
+/* HISTORY */
+
+.history-section {
+    background: #f4f6f9;
+}
+
+/* ======================================
+   NEW SERVICE SECTIONS
+====================================== */
+
+.service-section {
+    padding: 80px 8%;
+    background: #f4f6f9;
+}
+
+.alternate-section {
+    background: white;
+}
+
+.service-section h2 {
+    font-size: 34px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+
+.service-section .subtitle {
+    text-align: center;
+}
+
+.service-card {
+    height: 100%;
+    min-height: 220px;
+    padding: 30px 22px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+    border-bottom: 3px solid #2563eb;
+    text-align: center;
+}
+
+.alternate-section .service-card {
+    background: #f4f6f9;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px #00000020;
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+.service-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.service-btn {
+    display: table;
+    margin: 35px auto 0;
+}
+
+.history-note {
+    text-align: center;
+    color: #64748b;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
 /* MODAL */
 
 .modal {
@@ -349,21 +442,24 @@ footer h2 {
     margin-bottom: 10px;
 }
 
-/* RESPONSIVE */
+/* ======================================
+   RESPONSIVE DESIGN
+====================================== */
 
-@media (max-width: 950px) {
-    .cars-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
+@media (max-width: 1100px) {
     .navbar {
         flex-direction: column;
         gap: 20px;
     }
 
     .navbar ul {
-        flex-wrap: wrap;
         justify-content: center;
+    }
+}
+
+@media (max-width: 950px) {
+    .cars-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -391,5 +487,25 @@ footer h2 {
     .about-section,
     .contact-section {
         padding: 45px 5%;
+    }
+
+    .service-section {
+        padding: 50px 5%;
+    }
+
+    .service-section h2 {
+        font-size: 28px;
+    }
+
+    .navbar ul {
+        gap: 12px;
+    }
+
+    .navbar ul a {
+        font-size: 13px;
+    }
+
+    .card-buttons {
+        flex-direction: column;
     }
 }

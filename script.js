@@ -1,4 +1,3 @@
-
 // ======================================
 // AUTODRIVE - CAR MARKETPLACE
 // ======================================
@@ -171,6 +170,7 @@ function createCard(car) {
 
     const detailsButton = document.createElement("button");
     detailsButton.textContent = "Details";
+
     detailsButton.addEventListener("click", () => {
         showDetails(car.id);
     });
